@@ -1,0 +1,78 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: #fff;
+  color: #000;
+  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+}
+
+main {
+  width: min(800px, 100% - 32px);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  border-bottom: 2px solid #000;
+  padding-bottom: 8px;
+}
+
+h1 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.reps {
+  font-size: 1.1rem;
+}
+
+#reps {
+  display: inline-block;
+  min-width: 2ch;
+  font-weight: 700;
+  font-size: 1.6rem;
+}
+
+#reps.pulse {
+  animation: pulse 0.35s ease-out;
+}
+
+@keyframes pulse {
+  from { transform: scale(1.6); }
+  to { transform: scale(1); }
+}
+
+canvas {
+  width: 100%;
+  height: auto;
+  display: block;
+  cursor: pointer;
+  user-select: none;
+  touch-action: manipulation;
+}
+
+.dica {
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+kbd {
+  display: inline-block;
+  border: 2px solid #000;
+  border-radius: 4px;
+  padding: 0 6px;
+  font-family: inherit;
+  font-weight: 700;
+}
